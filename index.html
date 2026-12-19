@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>finance-backup — privacy policy</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+</style>
+</head>
+<body>
+<h1>finance-backup</h1>
+<p>finance-backup is a personal tool. Its only user is its owner, who runs it on their own home server to keep backups of their own data in their own Google Drive. It is not offered to anyone else.</p>
+
+<h2 id="privacy">Privacy policy</h2>
+<ul>
+  <li><strong>Access.</strong> The tool uses <a href="https://rclone.org/">rclone</a> with the Google Drive scope <code>drive.file</code>: it can see and change only the files it created itself, not the rest of the Drive.</li>
+  <li><strong>What it stores.</strong> Backup files, encrypted with <a href="https://restic.net/">restic</a> on the owner's server before they are uploaded. Google never sees the contents.</li>
+  <li><strong>Sharing.</strong> No data is collected, sold or shared with anyone. Nothing is sent anywhere except to the owner's own Google Drive.</li>
+  <li><strong>Revoking access.</strong> Access can be revoked at any time in the Google Account settings under "Third-party apps &amp; services".</li>
+</ul>
+<p>Last updated: 2026-12-19.</p>
+</body>
+</html>
